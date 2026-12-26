@@ -1,0 +1,14 @@
+* text=auto
+*.bat text eol=crlf
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.webp binary
+*.png binary
+*.ttf binary
+*.woff2 binary
+form-data.js linguist-generated=true
+icons.js linguist-vendored=true
+three.min.js linguist-vendored=true

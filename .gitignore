@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Local review captures and original working files
+/*.png
+/*.docx
+/AI成衣示例/
+/art/model0.webp
+/art/model5.webp
+/art/model6.webp
+/art/form*.webp

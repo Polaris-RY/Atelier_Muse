@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Muse</title>
+  <meta name="description" content="Atelier Muse is an AI-powered fashion design studio for sketching garments, exploring fabrics and colors, and previewing designs in 3D and on a model.">
+  <meta name="application-name" content="Atelier Muse">
+  <meta name="google" content="notranslate">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="logo.svg?v=am1">
+</head><body>
+<header>
+  <div class="identity" lang="en" translate="no">Atelier <em>Muse</em></div>
+  <button id="project" data-act="rename" title="重命名"><span>蓝雾华尔兹</span><i data-lucide="pencil"></i></button>
+  <nav id="steps"></nav>
+  <div id="actions">
+    <button data-act="looks"><i data-lucide="book-open"></i><span>灵感库</span></button>
+    <button data-act="history"><i data-lucide="history"></i><span>版本历史</span></button>
+    <button class="primary" data-act="export"><i data-lucide="download"></i>导出</button>
+  </div>
+</header>
+<main>
+  <aside id="left"></aside>
+  <section id="stage">
+    <div id="viewport"><canvas id="canvas" width="1024" height="1024"></canvas></div>
+    <div id="references" hidden></div>
+    <div id="fitting" hidden></div>
+    <div id="threeTools" class="floating" hidden></div>
+    <div class="floating" id="edits"></div>
+    <div class="floating" id="views"></div>
+    <div class="floating" id="angles"></div>
+    <div id="caption"></div>
+    <div class="floating" id="tools"></div>
+    <div class="floating" id="zoom"></div>
+    <div id="annotate"></div>
+    <div id="busy" hidden><div><i data-lucide="loader-circle"></i><span></span></div></div>
+  </section>
+  <aside id="right"></aside>
+</main>
+<footer><button data-act="left"><i data-lucide="shapes"></i>版型</button><button data-act="right"><i data-lucide="palette"></i>配色</button><button class="primary" data-act="next">下一步<i data-lucide="arrow-right"></i></button></footer>
+<dialog><div id="modal"></div></dialog>
+<div id="toast" role="status"></div>
+<input id="file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+<script src="icons.js"></script><script src="studio.js"></script><script src="collection.js"></script><script src="workshop.js"></script>
+<script src="pattern.js"></script><script src="ornaments.js"></script><script src="three.min.js"></script><script src="form-data.js"></script><script src="mannequin.js"></script><script src="fitting.js"></script><script src="app.js"></script>
+</body></html>
